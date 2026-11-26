@@ -1,4 +1,6 @@
 
+import Navbar from "../components/Navbar";
+
 const exercises = [
     {
         name: "Flat Bench Press",
@@ -27,34 +29,42 @@ const exercises = [
     }
 ];
 
-
 export default function ExercisesPage() {
     return (
-        <div className="p-4 bg-black text-white h-screen overflow-y-auto">
-            <h1 className="text-4xl md:text-6xl font-bold text-center">Exercises</h1>
-            <section className="my-4">
-                <p className="text-center text-lg md:text-xl my-8">
-                    Explore a variety of exercises to help you stay fit and healthy.
-                </p>
+        <main className="app-shell text-slate-800">
+            <div className="px-4">
+                <Navbar />
+            </div>
 
-                {/* exercise cards */}
+            <div className="mx-auto max-w-6xl px-4 pb-16">
+                <header className="py-10 text-center">
+                    <p className="mb-4 inline-flex rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-medium uppercase tracking-[0.18em] text-emerald-700">
+                        Exercise library
+                    </p>
+                    <h1 className="text-4xl font-bold text-slate-900 md:text-6xl">Exercises</h1>
+                    <p className="mx-auto mt-6 max-w-3xl text-lg text-slate-700 md:text-xl">
+                        Explore a variety of exercises to help you stay fit and healthy.
+                    </p>
+                </header>
+
                 <section className="mt-4">
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-                        {/* Example exercise card */}
+                    <div className="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3">
                         {exercises.map((exercise) => (
-                            <div key={exercise.name} className="p-4 border border-white rounded-xl shadow-md hover:shadow-lg transition">
-                                <h1 className="text-4xl font-bold">{exercise.name}</h1>
-                                <p className="mt-2">{exercise.description}</p>
-                                <video controls className="mt-2 w-full rounded-lg" loop>
+                            <article
+                                key={exercise.name}
+                                className="rounded-3xl border border-emerald-200 bg-white p-5 shadow-[0_18px_35px_-30px_rgba(15,23,42,0.8)] transition hover:-translate-y-0.5 hover:shadow-[0_22px_38px_-28px_rgba(16,185,129,0.5)]"
+                            >
+                                <h2 className="text-2xl font-semibold text-slate-900">{exercise.name}</h2>
+                                <p className="mt-3 text-slate-700">{exercise.description}</p>
+                                <video controls className="mt-4 w-full rounded-2xl border border-slate-200 bg-slate-100" loop>
                                     <source src={exercise.video} type="video/mp4" />
                                     Your browser does not support the video tag.
                                 </video>
-                            </div>
+                            </article>
                         ))}
                     </div>
-                
                 </section>
-            </section>
-        </div>
+            </div>
+        </main>
     );
 }

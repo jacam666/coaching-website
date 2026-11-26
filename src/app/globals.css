@@ -1,14 +1,14 @@
 @import "tailwindcss";
 
 :root {
-	--background: #06130f;
-	--foreground: #d8f8eb;
-	--surface: #0c2019;
-	--surface-strong: #113025;
-	--brand: #1f9d71;
-	--brand-strong: #15724f;
-	--accent: #5bc0ff;
-	--line: #2a5d4a;
+	--background: #f5faf6;
+	--foreground: #1f2d2a;
+	--surface: #ffffff;
+	--surface-strong: #eaf7f0;
+	--brand: #10b981;
+	--brand-strong: #059669;
+	--accent: #67d9ff;
+	--line: #cfeadf;
 }
 
 @theme inline {
@@ -32,9 +32,9 @@ body::before {
 	inset: 0;
 	pointer-events: none;
 	background:
-		radial-gradient(circle at 10% 8%, rgba(16, 185, 129, 0.15), transparent 34%),
-		radial-gradient(circle at 92% 6%, rgba(91, 192, 255, 0.14), transparent 30%),
-		radial-gradient(circle at 50% 100%, rgba(22, 163, 74, 0.11), transparent 42%);
+		radial-gradient(circle at 10% 8%, rgba(16, 185, 129, 0.12), transparent 34%),
+		radial-gradient(circle at 92% 6%, rgba(103, 217, 255, 0.12), transparent 30%),
+		radial-gradient(circle at 50% 100%, rgba(22, 163, 74, 0.08), transparent 42%);
 	z-index: -1;
 }
 
@@ -44,9 +44,9 @@ body::before {
 	flex-direction: column;
 	min-height: 100vh;
 	background:
-		radial-gradient(circle at 12% 10%, rgba(16, 185, 129, 0.13), transparent 34%),
-		radial-gradient(circle at 88% 8%, rgba(56, 189, 248, 0.1), transparent 28%),
-		linear-gradient(155deg, #06120f 0%, #0a1c17 50%, #04100d 100%);
+		radial-gradient(circle at 12% 10%, rgba(16, 185, 129, 0.08), transparent 34%),
+		radial-gradient(circle at 88% 8%, rgba(56, 189, 248, 0.08), transparent 28%),
+		linear-gradient(155deg, #f7fcf9 0%, #eefaf4 50%, #f6faf7 100%);
 }
 
 .app-shell::before {
@@ -55,10 +55,27 @@ body::before {
 	inset: 0;
 	pointer-events: none;
 	background:
-		linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-		linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+		linear-gradient(rgba(15, 118, 110, 0.03) 1px, transparent 1px),
+		linear-gradient(90deg, rgba(15, 118, 110, 0.03) 1px, transparent 1px);
 	background-size: 44px 44px;
-	opacity: 0.3;
+	opacity: 0.5;
+}
+
+main,
+section,
+div,
+span,
+label,
+input,
+textarea,
+button,
+p,
+h1,
+h2,
+h3,
+h4,
+a {
+	color: var(--foreground);
 }
 
 .app-shell > * {
