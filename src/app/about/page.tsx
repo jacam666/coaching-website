@@ -76,9 +76,9 @@ export default function About() {
                                     height={400}
                                     className="h-full min-h-[360px] w-full rounded-2xl object-cover border border-emerald-200/60"
                                 />
-                                <div className="absolute left-8 bottom-8 rounded-xl border border-amber-200/80 bg-black/60 px-4 py-3 backdrop-blur-md">
-                                    <p className="text-xs uppercase tracking-[0.15em] text-amber-200">Coaching Focus</p>
-                                    <p className="text-sm text-white">Strength, physique, and sustainable nutrition</p>
+                                <div className="absolute left-8 bottom-8 rounded-xl border border-amber-200/80 bg-amber-50/80 px-4 py-3 backdrop-blur-md">
+                                    <p className="text-xs uppercase font-bold tracking-[0.15em] text-amber-200">Coaching Focus</p>
+                                    <p className="text-sm">Strength, physique, and sustainable nutrition</p>
                                 </div>
                             </div>
                         </div>

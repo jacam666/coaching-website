@@ -71,7 +71,7 @@ export default function Home() {
                 alt="Luxury gym workout scene"
               className="relative h-[420px] w-full rounded-[1.4rem] object-cover brightness-90 contrast-110 saturate-90"
               />
-            <div className="absolute inset-x-4 bottom-4 rounded-2xl border border-slate-200/80 bg-white/75 p-3 shadow-[0_10px_25px_-18px_rgba(15,23,42,0.8)] backdrop-blur-sm">
+            <div className="absolute inset-x-4 bottom-4 rounded-2xl border border-amber-200/80 bg-emerald-100/80 p-3 ">
               <p className="text-[10px] font-medium uppercase tracking-[0.22em] text-emerald-700">Luxury fitness</p>
               <p className="mt-1 text-base font-semibold text-slate-900">Train smarter, not harder.</p>
               </div>
